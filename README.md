@@ -1,59 +1,94 @@
+Privacy Policy for CultivIQ
 
-# Privacy Policy for CultivIQ
-
-**Effective date:** 2026-04-13
+Effective Date: June 2026
 
 CultivIQ is developed and published by EliAd.
 
-This Privacy Policy explains how CultivIQ handles user data.
+This Privacy Policy explains how CultivIQ handles information and data when you use the application.
 
-## 1. Data Collection
+1. Information Stored by the App
 
-CultivIQ does **not collect, store, or share any personal data**.
+CultivIQ is designed to operate primarily using local storage on your device.
 
-All information entered in the app (such as plants, systems, and reservoirs) is stored **locally on your device only** and is never transmitted to any external server.
+Information you create within the app, including but not limited to:
 
-## 2. Data Usage
+* Plants
+* Crops
+* Reservoirs
+* Hydroponic systems
+* Production plans
+* Nutrient records
+* Application settings
 
-All data entered by the user is used solely to provide the core functionality of the application, including:
+is stored locally on your device and is not transmitted to EliAd servers.
 
-* Managing hydroponic systems
-* Tracking plant growth
-* Organizing user data within the app
+2. Advertising
 
-This data remains entirely on your device.
+CultivIQ may display advertisements provided by Google AdMob.
 
-## 3. Data Sharing
+Google AdMob may collect and process certain information in accordance with Google's own Privacy Policy, including information related to:
 
-CultivIQ does **not share any data** with third parties.
+* Device identifiers
+* Advertising identifiers
+* App interactions
+* Diagnostic information
+* Approximate location information (depending on device settings and AdMob configuration)
 
-There are no analytics tools, advertising SDKs, or external data processors integrated into the app.
+This information is collected and processed by Google, not by EliAd.
 
-## 4. Permissions
+For more information, please review Google's Privacy Policy:
+https://policies.google.com/privacy
 
-CultivIQ may request the following permissions:
+3. Notifications
 
-* Notifications: used only to send reminders related to the app features
+CultivIQ may request permission to send notifications.
 
-These permissions are optional and are only used for core app functionality.
+Notifications are used exclusively for application features such as:
 
-## 5. Data Security
+* Crop reminders
+* Reservoir reminders
+* Production planning reminders
+* Other user-configured alerts
 
-Since all data is stored locally on your device, you are responsible for maintaining the security of your device.
+Notification permissions are optional and can be disabled at any time in your device settings.
 
-CultivIQ does not transmit or store your data externally.
+4. Data Sharing
 
-## 6. Children's Privacy
+EliAd does not sell, rent, or share user-created application data with third parties.
 
-CultivIQ does not target children specifically and does not knowingly collect any personal information.
+However, third-party services integrated into the app, such as Google AdMob, may process limited technical information as described in their own privacy policies.
 
-## 7. Changes to This Policy
+5. Data Security
 
-This Privacy Policy may be updated in the future. Any changes will be reflected within the app or in the updated policy.
+Most user-generated information is stored locally on your device.
 
-## 8. Contact
+Because data remains primarily on your device, you are responsible for maintaining the security of your device and any backups you create.
 
-If you have any questions about this Privacy Policy, you can contact:
+6. Children's Privacy
+
+CultivIQ is not specifically directed toward children under the age of 13.
+
+The application does not knowingly collect personal information from children.
+
+7. Your Choices
+
+You may:
+
+* Disable notifications through your device settings
+* Reset or limit advertising identifiers through your device settings
+* Delete application data by uninstalling the app or clearing its storage
+
+8. Changes to This Policy
+
+This Privacy Policy may be updated periodically.
+
+Any future updates will be reflected through an updated version of this policy and/or within the application.
+
+9. Contact
+
+If you have questions regarding this Privacy Policy, please contact:
 
 EliAd
-eliad.support@gmail.com
+
+Email: [eliad.support@gmail.com](mailto:eliad.support@gmail.com)
+
